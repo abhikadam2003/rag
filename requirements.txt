@@ -1,12 +1,14 @@
-streamlit
+streamlit==1.32.2
 
-# Pin LangChain to a version that still exposes `langchain.chains`
 langchain==0.2.16
 langchain-community==0.2.16
-langchain-huggingface
+langchain-huggingface==0.0.3
 langchain-text-splitters==0.2.2
 
-faiss-cpu
-transformers
-torch
-sentence-transformers
+faiss-cpu==1.7.4
+
+transformers==4.41.2
+huggingface_hub==0.23.4
+sentence-transformers==2.7.0
+
+torch==2.2.2
