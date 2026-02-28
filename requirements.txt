@@ -1,0 +1,12 @@
+streamlit
+
+# Pin LangChain to a version that still exposes `langchain.chains`
+langchain==0.2.16
+langchain-community==0.2.16
+langchain-huggingface
+langchain-text-splitters==0.2.2
+
+faiss-cpu
+transformers
+torch
+sentence-transformers

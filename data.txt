@@ -1,0 +1,67 @@
+RAG Chatbot Project Documentation
+
+Overview:
+This project demonstrates a Retrieval-Augmented Generation (RAG) chatbot built using Streamlit, LangChain, FAISS, and Hugging Face models. The chatbot answers user queries based on a custom knowledge base stored locally.
+
+What is RAG?
+Retrieval-Augmented Generation (RAG) is an AI technique that combines information retrieval with text generation. Instead of relying only on a model’s pre-trained knowledge, RAG retrieves relevant documents from a data source and uses them as context to generate accurate answers.
+
+System Architecture:
+1. Data Source:
+   The knowledge base is stored in a text file (data.txt).
+
+2. Text Processing:
+   The text is split into smaller chunks for efficient processing.
+
+3. Embeddings:
+   Each chunk is converted into vector embeddings using the model:
+   all-MiniLM-L6-v2 (Hugging Face)
+
+4. Vector Database:
+   FAISS is used to store and search embeddings efficiently.
+
+5. Retrieval:
+   When a user asks a question, the system retrieves the most relevant chunks.
+
+6. Generation:
+   The model google/flan-t5-base generates a final answer based on retrieved context.
+
+Technologies Used:
+- Python
+- Streamlit (UI)
+- LangChain (RAG pipeline)
+- FAISS (vector search)
+- Hugging Face Transformers
+
+Key Features:
+- Works completely offline (local vector database)
+- Fast and efficient search using FAISS
+- Easy to update knowledge base
+- User-friendly interface
+
+How It Works:
+1. User enters a query
+2. System converts query into embedding
+3. FAISS finds similar text chunks
+4. Retrieved chunks are sent to LLM
+5. LLM generates final answer
+
+Advantages:
+- More accurate than standard LLM responses
+- Uses custom knowledge
+- Reduces hallucination
+- Scalable for larger datasets
+
+Limitations:
+- Depends on quality of data.txt
+- Initial loading time can be high
+- Requires re-indexing after updates
+
+Future Improvements:
+- Add PDF/document upload support
+- Use more advanced LLMs
+- Deploy on cloud (AWS)
+- Add chat history memory
+
+Conclusion:
+This project showcases how RAG can be used to build intelligent and context-aware chatbots using local resources.
